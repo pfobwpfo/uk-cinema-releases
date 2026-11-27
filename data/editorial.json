@@ -334,7 +334,22 @@
     ]
   },
   "Disney's Hexed": {
-    "synopsis": "An unconventional teenager discovers magical powers and is swept into a hidden witch realm, where she and her cautious mother uncover family secrets."
+    "genre": "Animation, Fantasy",
+    "review": "This colourful witch fantasy has an appealing mother-daughter premise and a lively voice cast, but its familiar magical-world adventure feels overstuffed with recycled ideas and lacks the wit, warmth or visual invention needed to make it distinctive. Younger viewers may enjoy the spectacle, though older audiences are likely to find it a rather hollow and underwhelming experience.",
+    "sources": [
+      {
+        "outlet": "The Guardian",
+        "url": "https://www.theguardian.com/film/2026/nov/24/hexed-movie-review-disney"
+      },
+      {
+        "outlet": "Radio Times",
+        "url": "https://www.radiotimes.com/movies/hexed-review/"
+      },
+      {
+        "outlet": "Screen",
+        "url": "https://www.screendaily.com/reviews/hexed-review-uninspiring-disney-animation-about-a-teen-witch-fails-to-generate-a-great-deal-of-magic/5222730.article"
+      }
+    ]
   },
   "Ghost Soldier": {
     "genre": "Action, Thriller",
